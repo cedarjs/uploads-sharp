@@ -32,12 +32,12 @@
     "@cedarjs/uploads": "8.0.0-canary.3435",
     "@types/node": "24.10.4",
     "oxfmt": "0.59.0",
-    "sharp": "0.35.5",
+    "sharp": "0.35.6",
     "typescript": "7.0.2"
   },
   "peerDependencies": {
     "@cedarjs/uploads": ">=8.0.0-canary.3435",
-    "sharp": "0.35.5"
+    "sharp": "0.35.6"
   },
   "engines": {
     "node": ">=24.0.0"
